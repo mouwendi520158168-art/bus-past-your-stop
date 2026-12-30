@@ -5,6 +5,4 @@
 
 # Your Bus Drove Right Past Your Stop — One-Sentence Excuse
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64
-
-`main.py` writes the one-sentence excuse, in the bus's own voice, to `entry.txt`.
+This is an entry for a make.fun bounty. Running `main.py` writes a one-sentence excuse, told in the voice of the bus that drove right past your stop, to `entry.txt` (under `/output` when available, otherwise the current directory).
