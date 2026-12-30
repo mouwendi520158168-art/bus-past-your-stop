@@ -2,6 +2,7 @@
 
 import os
 
+# One-sentence excuse in the voice of the bus that drove right past your stop.
 ENTRY = "I saw you waving, but with your umbrella inside-out and rain up to your ankles you looked less like a passenger and more like a man christening a boat, and I don't stop for ceremonies."
 
 
